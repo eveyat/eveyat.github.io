@@ -1,0 +1,105 @@
+.Hobbies{
+    color: #1162ac;/*color azul*/
+    font-size: 2em; /*Tamaño doble*/
+    font-family: "Arial,sans-seriff";
+}
+
+.Habilidades{
+    color: #4B0082;
+    font-size: 24px;
+    font-family:'Lucida Handwriting', 'Segoe Script', cursive;
+}
+
+.FortalezasyDebilidades{
+    color: #FF0000;
+    font-size: 1.5rem;
+    font-family: Helvetica, Arial, sans-serif;
+}
+
+.HistorialAcademico{
+    color: #800080;
+    font-size: 16px;
+    font-family: 'Courier New', monospace;
+}
+
+table, th, td {
+  border: 1px solid black;
+}
+
+.FortalezasyDebilidades h3 {
+    text-align: center;
+    width: 100%;
+    border: 2px solid red;
+}
+
+.F1 {
+    border-style: dashed;
+    text-align: left;
+    border-width: 6px;
+    border-color: #000; /* O el color que prefieras, por ejemplo: red, blue, etc. */
+}
+
+/* Variaciones Serie F */
+.F2 {
+    border-style: solid;
+    text-align: center;
+    border-width: 2px;
+    border-color: #3498db;
+}
+
+.F3 {
+    border-style: dashed;
+    text-align: right;
+    border-width: 4px;
+    border-color: #e67e22;
+}
+
+/* Variaciones Serie D */
+.D1 {
+    border-style: dotted;
+    text-align: left;
+    border-width: 1px;
+    border-color: #2ecc71;
+}
+
+.D2 {
+    border-style: double;
+    text-align: center;
+    border-width: 6px;
+    border-color: #9b59b6;
+}
+
+.D3 {
+    border-style: groove;
+    text-align: justify;
+    border-width: 8px;
+    border-color: #f1c40f;
+}
+
+.D4 {
+    border-style: ridge;
+    text-align: left;
+    border-width: 5px;
+    border-color: #e74c3c;
+}
+
+.D5 {
+    border-style: solid;
+    text-align: right;
+    border-width: 10px;
+    border-color: #2c3e50;
+}
+
+.D6 {
+    border-style: dashed;
+    text-align: center;
+    border-width: 3px;
+    border-color: #1abc9c;
+}
+
+.D7 {
+    border-style: dotted;
+    text-align: justify;
+    border-width: 2px;
+    border-color: #7f8c8d;
+}
